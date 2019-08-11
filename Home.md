@@ -7,7 +7,9 @@ This wiki is where I'll be documenting all of the design/implementation decision
 _The design of our architecture will be inspired primarily by this [Intel article]._
 
 ## Framework
-[[Framework Namespace|Framework namespace]]
+> The framework is responsible for tying in all the different pieces of the engine together. Engine initialization occurs within the framework, with the exception of the managers which are globally instantiated. The information about the scene is also stored in the framework.
+
+[[Read more...|Framework namespace]]
 
 ## Managers
 

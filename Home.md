@@ -1,1 +1,1 @@
-Welcome to the engine wiki!
+This wiki is where I'll be documenting all of the design/implementation decisions I make along the way.  I'll create high-level sections on this main page with links to more detailed pages under each section.

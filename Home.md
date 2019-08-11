@@ -12,6 +12,9 @@ _The design of our architecture will be inspired primarily by this [Intel articl
 [[Read more...|Framework namespace]]
 
 ## Managers
+> The managers provide global functionality within the engine and are implemented as singletons, meaning there will only be one instantiation made available for each type of manager. The reason they are singletons is because their resources should not be duplicated as they will cause redundancy and potential processing performance implications. They also provide common functionality that will be useable across all the systems.
+
+[[Read more...|Managers namespace]]
 
 ## Systems
 

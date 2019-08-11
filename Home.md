@@ -7,6 +7,7 @@ This wiki is where I'll be documenting all of the design/implementation decision
 _The design of our architecture will be inspired primarily by this [Intel article]._
 
 ## Framework
+[[Framework Namespace|Framework namespace]]
 
 ## Managers
 

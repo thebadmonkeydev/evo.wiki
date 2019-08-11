@@ -16,7 +16,17 @@ _The design of our architecture will be inspired primarily by this [Intel articl
 
 [[Read more...|Managers namespace]]
 
+## Interfaces
+> The interfaces are the means of communication between the framework, the managers, and the systems. The framework and the managers reside within the engine and therefore the framework has direct access to the managers. The systems, however, reside outside of the engine and have different functionality from each other making it necessary to have a common method for accessing them. Also, the systems do not have direct access to the managers so they also need a method for accessing the managers but not necessarily the full functionality as certain items should only be accessible to the framework.
+
+The interfaces provide a set functionality that needs to be implemented in order to have a common method of access. This makes it unnecessary for the framework to know the details about a specific system as it can communicate to it through a known set of calls.
+
+[[Read more...|Interfaces]]
+
 ## Systems
+> The systems are what provide the game functionality to the engine. Without them the engine would just spin endlessly without any tasks to perform. In order to keep the engine from having to know about all the different system types, systems must implement the interfaces described in section 4.3, “System Interfaces”. This makes it much simpler to add a new system to the engine since the engine won’t need to know about the details.
+
+[[Read more...|Systems]]
 
 
 [Engine Foundations]:https://github.com/badmonkeys/engine/projects/2

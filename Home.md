@@ -3,6 +3,9 @@ This wiki is where I'll be documenting all of the design/implementation decision
 # Motivation
 The design of our engine is inspired primarily by this [Intel article].  I've always been fascinated with game engines even before there was a such thing as a packaged scene graph product.  This engine will be cross-platform, supporting Linux/MacOSX/Windows, open source (obviously), and DEEPLY multi-threaded.  I'd like to take a from-scratch look at building a multi-threaded game engine.
 
+# Examples
+I'm including an `/examples` directory at the root of the project which will be used both as a test bed as well as provide examples for client application development (hopefully built fairly organically as we build/test different engine features.
+
 # Active Projects
 - [Engine Foundations]
 

@@ -6,17 +6,17 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-== ``Evo::Logger``
+== Logging __WITH__ Evo
+Evo uses a registry of loggers to allow for different systems, features, etc. to have different logging formats or destinations.  It is possible to log to the stdout console or to a file currently.
 
+.Logging to the console
+[source,cpp]
+----
+#include <evo-engine.h>
 
-|===
-|Member |Visibility |Return Type
+Evo::Logger* logger = Evo::Logger::register_logger("gamelog");
+logger->info("Hello console logs!");
+----
 
-|``register_logger(const std::string& name)``
-|static public
-|``Evo::Logger*``
+== Loggin __IN__ Evo
 
-|``get(const std::string& name)``
-|``Evo::Logger*``
-
-|===

@@ -1,3 +1,5 @@
+include::_AHeader.asciidoc
+
 This wiki is where I'll be documenting all of the design/implementation decisions I make along the way.  I'll create high-level sections on this main page with links to more detailed pages under each section.
 
 _Disclaimer: This documentation assumes at least a general knowledge of game engine use.  I will not be discussing how to make a game, but rather the design, implementation, and use of some more advanced programming techniques._

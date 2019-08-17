@@ -34,14 +34,27 @@ typedef int32_t  s32;
 typedef uint32_t u32;
 typedef int64_t  s64;
 typedef uint64_t u64;
-
+typedef float    r32;
+typedef double   r64;
 ----
 
 === Syntax Sugar
-We'll also define a couple of types to function as syntax sugar to make some type punning easier
+We'll also define a couple of types to function as syntax sugar to make some type punning easier.  We've also choosen to represent `ubool` as a 4-byte type because booleans are often returned from functions and passing 4 bytes is in most cases more efficient than passing a single byte.
 
 [source,cpp]
 ----
-typedef unsigned char uchar;
+#ifndef TRUE
+#define TRUE 1
+#endif
+
+#ifndef FALSE
+#define FALSE 0
+#endif
+
+typedef unsigned char tchar;
+typedef unsigned char tbyte;
+typedef u32           tbool;
+
 typedef uintptr_t     uptr;
+typedef size_t        tmemsize;
 ----

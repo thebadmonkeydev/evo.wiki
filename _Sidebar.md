@@ -3,8 +3,9 @@
   - [[Execution Workflow|Entrypoint]]
   - [[Primitive Types|Primitives]]
   - [[Memory Management|Memory]]
-  - [[Logging|Logging]]
-  - [[Configuration Files|Config]]
+  - [[Debugging|Debugging]]
+    - [[Assertions|Assertions]]
+    - [[Logging|Logging]]
 - [[Framework|Framework]]
   - [[Game Loop|Game Loop]]
   - [[Scheduler|Scheduler]]
@@ -18,5 +19,8 @@
   - [[Platform|Platform Manager]]
 - [[Interfaces|Interfaces]]
 - [[Systems|Systems]]
+  - [[File System Access|File System]]
+    - [[Configuration Files|Config]]
+    - [[Asset Files|Assets]]
 - Examples
   - [Example 1 - Basic execution workflow](https://github.com/thebadmonkeydev/evo/tree/master/examples/ex01)

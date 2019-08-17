@@ -9,17 +9,14 @@ endif::[]
 == ``Evo::Logger``
 
 
-[cols=2*,options=header]
 |===
-|Member
-|Visibility
+|Member |Visibility |Return Type
 
 |``register_logger(const std::string& name)``
-|Web Browser
+|static public
+|``Evo::Logger*``
 
-|Ruby
-|Programming Language
+|``get(const std::string& name)``
+|``Evo::Logger*``
 
-|TorqueBox
-|Application Server
 |===

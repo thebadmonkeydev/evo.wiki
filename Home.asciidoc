@@ -55,7 +55,3 @@ The System interfaces represent the means of communication between managers, the
 
 === link:Systems.asciidoc[Systems]
 Systems represent the more classically identified pieces of a game engine.  The graphics, audio, physics, etc. systems are implemented independently of one another and communicate with managers through the interfaces described above.
-
-
-[Intel article]:https://software.intel.com/en-us/articles/designing-the-framework-of-a-parallel-game-engine/
-

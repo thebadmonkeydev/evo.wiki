@@ -7,3 +7,4 @@ ifdef::env-github[]
 endif::[]
 
 :toc:
+:toc-title:

@@ -11,6 +11,19 @@ endif::[]
 
 == The problem
 
+=== Stack vs. Heap
 
 == The Solution
 In C++ there are two places to allocate memory
+
+=== Controlling Allocation
+
+=== The Allocator Pattern
+
+=== Allocators
+
+==== Linear Allocator
+
+==== Block__(Pool)__ Allocator
+
+==== Heap Allocator

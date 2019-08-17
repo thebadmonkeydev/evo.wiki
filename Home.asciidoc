@@ -14,7 +14,10 @@ endif::[]
 
 This wiki is where I'll be documenting all of the design/implementation decisions I make along the way.  I'll create high-level sections on this main page with links to more detailed pages under each section.
 
-_Disclaimer: This documentation assumes at least a general knowledge of game engine use.  I will not be discussing how to make a game, but rather the design, implementation, and use of some more advanced programming techniques._
+[NOTE]
+====
+This documentation assumes at least a general knowledge of game engine use.  I will not be discussing how to make a game, but rather the design, implementation, and use of some more advanced programming techniques.
+====
 
 === Motivations
 The design of our engine is inspired primarily by this link:https://software.intel.com/en-us/articles/designing-the-framework-of-a-parallel-game-engine/[Intel article].  I've always been fascinated with game engines even before there was a such thing as a packaged scene graph product.  This engine will be cross-platform, supporting Linux/MacOSX/Windows, open source (obviously), and DEEPLY multi-threaded.  I'd like to take a from-scratch look at building a multi-threaded game engine.
@@ -32,26 +35,25 @@ There is also another CMake project located in `/benchmark` that will be used as
 == Engine Architecture
 
 === link:Core.md[Core]
-__The core of the Evo engine implements low-level functionality such as platform-independent typedefs, memory allocation/management, configuration management, and really anything necessary for engine functionality outside of the framework, manager, system abstractions. This includes multi-platform concerns for building the library packages as well as providing any vendor-specific code we decide to include.  This area is intended to provide a stable, cross-platform skelaton upon which to build the really meaty parts of the engine illustrated in the diagram below.__
+The core of the Evo engine implements low-level functionality such as platform-independent typedefs, memory allocation/management, configuration management, and really anything necessary for engine functionality outside of the framework, manager, system abstractions. This includes multi-platform concerns for building the library packages as well as providing any vendor-specific code we decide to include.  This area is intended to provide a stable, cross-platform skelaton upon which to build the really meaty parts of the engine illustrated in the diagram below.
 
 [#architecture-diagram]
 [link=https://software.intel.com/en-us/articles/designing-the-framework-of-a-parallel-game-engine]
 image:framework-manager-systems-architecture.jpg[Framework/Manager/System Architecture Diagram from Intel]
-~Multi-threaded architecture diagram from Intel~
+__Multi-threaded architecture diagram from Intel__
 
 
 === link:Framework.asciidoc[Framework]
-__The "framework" composes the functional elements of the engine that glue together the managers and subsystems into a coherent application.  This includes the implementation of the actual game loop, universal scene/object abstractions, and the scheduler.__
-
+The "framework" composes the functional elements of the engine that glue together the managers and subsystems into a coherent application.  This includes the implementation of the actual game loop, universal scene/object abstractions, and the scheduler.
 
 === link:Managers.asciidoc[Managers]
-__Engine global functionality is broken up into singleton managers.  For instance, the Task manager that is responsible for queueing and executing jobs from the system interface.  This is consequently one of the most important managers regarding thread safety/performance.__
+Engine global functionality is broken up into singleton managers.  For instance, the Task manager that is responsible for queueing and executing jobs from the system interface.  This is consequently one of the most important managers regarding thread safety/performance.
 
 === link:Interfaces.asciidoc[Interfaces]
-__The System interfaces represent the means of communication between managers, the framework, and independent sub systems such as the graphics or audio systems.  THe framework also has access to subsystems via these same interfaces.__
+The System interfaces represent the means of communication between managers, the framework, and independent sub systems such as the graphics or audio systems.  THe framework also has access to subsystems via these same interfaces.
 
 === link:Systems.asciidoc[Systems]
-__Systems represent the more classically identified pieces of a game engine.  The graphics, audio, physics, etc. systems are implemented independently of one another and communicate with managers through the interfaces described above.__
+Systems represent the more classically identified pieces of a game engine.  The graphics, audio, physics, etc. systems are implemented independently of one another and communicate with managers through the interfaces described above.
 
 
 [Intel article]:https://software.intel.com/en-us/articles/designing-the-framework-of-a-parallel-game-engine/

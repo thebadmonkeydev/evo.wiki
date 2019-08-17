@@ -31,20 +31,16 @@ __The core of the Evo engine implements low-level functionality such as platform
 
 
 .**link:Framework.asciidoc[Framework]**
-* [[Framework|Framework namespace]]
 __The "framework" composes the functional elements of the engine that glue together the managers and subsystems into a coherent application.  This includes the implementation of the actual game loop, universal scene/object abstractions, and the scheduler.__
 
 
 .**link:Managers.asciidoc[Managers]**
-* [[Managers|Managers namespace]]
 __Engine global functionality is broken up into singleton managers.  For instance, the Task manager that is responsible for queueing and executing jobs from the system interface.  This is consequently one of the most important managers regarding thread safety/performance.__
 
 .**link:Interfaces.asciidoc[Interfaces]**
-* [[System Interfaces|Interfaces]]
 __The System interfaces represent the means of communication between managers, the framework, and independent sub systems such as the graphics or audio systems.  THe framework also has access to subsystems via these same interfaces.__
 
 .**link:Systems.asciidoc[Systems]**
-* [[Systems|Systems]]
 __Systems represent the more classically identified pieces of a game engine.  The graphics, audio, physics, etc. systems are implemented independently of one another and communicate with managers through the interfaces described above.__
 
 

@@ -1,7 +1,11 @@
-- Home
+- [[Home|Home]]
 - Engine Design
-  - Core
-    - Types and Memory Management
-    - Logging
-    - Configuration Files
+  - [[Core|Design - Core]]
+    - [[Types and Memory Management|Design - Memory]]
+    - [[Logging|Design - Logging]]
+    - [[Configuration Files|Design - Configuration]]
 - Using Evo
+  - [[Core|Usage - Core]]
+    - [[Types and Memory Management|Usage - Memory]]
+    - [[Logging|Usage - Logging]]
+    - [[Configuration Files|Usage - Configuration]]

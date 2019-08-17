@@ -35,9 +35,9 @@ There is also another CMake project located in `/benchmark` that will be used as
 __The core of the Evo engine implements low-level functionality such as platform-independent typedefs, memory allocation/management, configuration management, and really anything necessary for engine functionality outside of the framework, manager, system abstractions. This includes multi-platform concerns for building the library packages as well as providing any vendor-specific code we decide to include.  This area is intended to provide a stable, cross-platform skelaton upon which to build the really meaty parts of the engine illustrated in the diagram below.__
 
 [#architecture-diagram]
-.Multi-threaded architecture diagram from Intel
 [link=https://software.intel.com/en-us/articles/designing-the-framework-of-a-parallel-game-engine]
 image:framework-manager-systems-architecture.jpg[Framework/Manager/System Architecture Diagram from Intel]
+~Multi-threaded architecture diagram from Intel~
 
 
 === link:Framework.asciidoc[Framework]

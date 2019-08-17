@@ -1,6 +1,6 @@
 This wiki is where I'll be documenting all of the design/implementation decisions I make along the way.  I'll create high-level sections on this main page with links to more detailed pages under each section.
 
-_Disclaimer: This documentation assumes at least a general knowledge of game engine use.  I will not be discussing how to make a game, but rather the design, implementation, and use of some more advanced programming techniques.
+_Disclaimer: This documentation assumes at least a general knowledge of game engine use.  I will not be discussing how to make a game, but rather the design, implementation, and use of some more advanced programming techniques._
 
 # Motivation
 The design of our engine is inspired primarily by this [Intel article].  I've always been fascinated with game engines even before there was a such thing as a packaged scene graph product.  This engine will be cross-platform, supporting Linux/MacOSX/Windows, open source (obviously), and DEEPLY multi-threaded.  I'd like to take a from-scratch look at building a multi-threaded game engine.

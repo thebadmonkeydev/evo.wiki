@@ -14,7 +14,7 @@ I'm including an `/examples` directory at the root of the project which will be 
 # Engine Architecture
 
 - [[Core|Core]]
-  - [[Logging|core/Logging]]
+  - [[Logging|Core-Logging]]
 
 - [[Framework|Framework namespace]]
 

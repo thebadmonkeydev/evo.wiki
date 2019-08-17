@@ -6,7 +6,12 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
+:toc:
+
+= Game Engine Logging
+
 == Logging with Evo
+
 Logging in Evo is fast and multithreaded. uses a registry of loggers to allow for different systems, features, etc. to have different logging formats or destinations.  It is possible to log to the stdout console or to a file currently.
 
 Evo supports logging messages at the ``TRACE``, ``DEBUG``, ``INFO``, ``WARN``, ``ERROR``, and ``CRITICAL`` levels and they are defined like this:
@@ -34,7 +39,7 @@ logger->debug("Debugging");
 logger->info("Information");
 logger->warn("Warnings");
 logger->error("Error Will Robinson!");
-logger->critical("Oh F*&$K!");
+logger->critical("Oh F*&K!");
 ----
 
 ==== Logging to a file
@@ -48,7 +53,7 @@ logger->info("Hello file logs! (and console too)");
 
 [NOTE]
 ====
-Right now logging to a file also logs to the console as well.  There is currently no way to change this behavior.
+Right now logging to a file also logs to the console.  There is currently no way to change this behavior.
 ====
 
 == Setting the log level

@@ -2,3 +2,4 @@
 - Types
 - Memory
 - Logging
+- Configuration

@@ -1,0 +1,14 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+:toc:
+:toc-title:
+
+Unfortunately there are many different ways to reference primitive types in C++.  Some also have some different properties depending on the specific compiler used.  To help ensure consistency and cross-platform compatibility Evo defines its own primitive types along with several sanity checks to ensure we know exactly what the size of all our types are without platform specific branching.
+
+

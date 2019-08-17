@@ -15,6 +15,8 @@ Unfortunately there are many different ways to reference primitive types in C++.
 == New typedefs
 Since there are many different ways to define a type, we have to choose a single approach and use it as the standard for all primitive types used throughout the engine (and hopefully client game applications as well).  Somewhat arbitrarily, we've choosen to use the types defined in `cstdint.h`.
 
+IMPORTANT: It's important to make sure that we use __ONLY__ these primitive types in the engine.  This is the only way we can ensure platform safety.
+
 [source,cpp]
 ----
 #include <cstdint>
@@ -37,5 +39,3 @@ We'll also define a couple of types to function as syntax sugar to make some typ
 typedef unsigned char uchar;
 typedef uintptr_t     uptr;
 ----
-
-IMPORTANT: It's important to make sure that we use __ONLY__ these primitive types in the engine.  This is the only way we can ensure platform safety.

@@ -15,21 +15,22 @@ Since this wiki serves to document both the engine design/implementation process
 
 # Engine Architecture
 
-- [[Core|Core]]
-  - Configuration
-    - [[Engine Configuration|Engine Configuration]]
-    - [[Game Configuration|Game Configuration]]
-  - [[Memory Management|Memory]]
-  - [[Logging|Logging]]
+* [[Core|Core]]
+** Configuration
+*** [[Engine Configuration|Engine Configuration]]
+**** [[Game Configuration|Game Configuration]]
+*** [[Memory Management|Memory]]
+*** [[Logging|Logging]]
 
-- [[Framework|Framework namespace]]
+* [[Framework|Framework namespace]]
 
-- [[Managers|Managers namespace]]
+* [[Managers|Managers namespace]]
 
-- [[System Interfaces|Interfaces]]
+* [[System Interfaces|Interfaces]]
 
-- [[Systems|Systems]]
+* [[Systems|Systems]]
 
 
 [Engine Foundations]:https://github.com/badmonkeys/engine/projects/2
 [Intel article]:https://software.intel.com/en-us/articles/designing-the-framework-of-a-parallel-game-engine/
+

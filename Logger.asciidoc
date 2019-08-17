@@ -6,7 +6,7 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-== Logging __WITH__ Evo
+== Logging with Evo
 Evo uses a registry of loggers to allow for different systems, features, etc. to have different logging formats or destinations.  It is possible to log to the stdout console or to a file currently.
 
 Evo supports logging messages at the ``TRACE``, ``DEBUG``, ``INFO``, ``WARN``, ``ERROR``, and ``CRITICAL`` levels.
@@ -29,10 +29,13 @@ Evo::Logger* logger = Evo::Logger::register_logger("gamelog", "logs/gamelog.txt"
 logger->info("Hello file logs!");
 ----
 
-IMPORTANT: Right now logging to a file also logs to the console as well.  There is currently no way to change this behavior
+[NOTE]
+====
+Right now logging to a file also logs to the console as well.  There is currently no way to change this behavior.
+====
 
 == Setting the log level
-Evo supports logging messages at the ``TRACE``, ``DEBUG``, ``INFO``, ``WARN``, ``ERROR``, and ``CRITICAL`` levels.  It allows setting a logging level to each of these levels __except__ 1.  ``CRITICAL`` messages are always logged.  As an example, setting the logging level to ``WARN`` will display all log messages of level ``WARN`` or higher.
+Evo supports logging messages at the ``TRACE``, ``DEBUG``, ``INFO``, ``WARN``, ``ERROR``, and ``CRITICAL`` levels.  You can set a logger to only log messages above a certain level.  As an example, setting the logging level to ``WARN`` will display all log messages of level ``WARN`` or higher.
 
 [source,cpp]
 ----
@@ -42,7 +45,9 @@ Evo::Logger* logger = Evo::Logger::register_logger("gamelog", "logs/gamelog.txt"
 logger->level(Evo::Logger::Levels::Warn);
 ----
 
-== Loggin __IN__ Evo
+IMPORTANT: ``CRITICAL`` log messages are always logged
+
+== Loggin in the Evo engine itself
 If you need access to the debugging logs in the Evo engine itself you can enable this output by defining ``DEBUG`` prior to including the ``evo-engine`` header
 
 [source,cpp]

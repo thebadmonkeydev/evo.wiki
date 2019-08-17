@@ -1,8 +1,0 @@
-
-
-# Classes
-
-**Evo::Logger**
-
-
-foo

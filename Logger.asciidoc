@@ -1,0 +1,25 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+== ``Evo::Logger``
+
+
+[cols=2*,options=header]
+|===
+|Member
+|Visibility
+
+|``register_logger(const std::string& name)``
+|Web Browser
+
+|Ruby
+|Programming Language
+
+|TorqueBox
+|Application Server
+|===

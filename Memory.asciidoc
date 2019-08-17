@@ -6,6 +6,10 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
+## Types
+
+
+
 [NOTE]
 ====
 A sample note admonition.

@@ -7,9 +7,21 @@ ifdef::env-github[]
 endif::[]
 
 == Logging with Evo
-Evo uses a registry of loggers to allow for different systems, features, etc. to have different logging formats or destinations.  It is possible to log to the stdout console or to a file currently.
+Logging in Evo is fast and multithreaded. uses a registry of loggers to allow for different systems, features, etc. to have different logging formats or destinations.  It is possible to log to the stdout console or to a file currently.
 
-Evo supports logging messages at the ``TRACE``, ``DEBUG``, ``INFO``, ``WARN``, ``ERROR``, and ``CRITICAL`` levels.
+Evo supports logging messages at the ``TRACE``, ``DEBUG``, ``INFO``, ``WARN``, ``ERROR``, and ``CRITICAL`` levels and they are defined like this:
+
+[source,cpp]
+----
+enum Levels {
+  Trace = 0,
+  Debug,
+  Info,
+  Warn,
+  Error,
+  Critical
+};
+----
 
 ==== Logging to the console
 [source,cpp]
@@ -17,7 +29,12 @@ Evo supports logging messages at the ``TRACE``, ``DEBUG``, ``INFO``, ``WARN``, `
 #include <evo-engine.h>
 
 Evo::Logger* logger = Evo::Logger::register_logger("gamelog");
-logger->info("Hello console logs!");
+logger->trace("Tracing");
+logger->debug("Debugging");
+logger->info("Information");
+logger->warn("Warnings");
+logger->error("Error Will Robinson!");
+logger->critical("Oh F*&$K!");
 ----
 
 ==== Logging to a file
@@ -26,7 +43,7 @@ logger->info("Hello console logs!");
 #include <evo-engine.h>
 
 Evo::Logger* logger = Evo::Logger::register_logger("gamelog", "logs/gamelog.txt");
-logger->info("Hello file logs!");
+logger->info("Hello file logs! (and console too)");
 ----
 
 [NOTE]
@@ -55,5 +72,3 @@ If you need access to the debugging logs in the Evo engine itself you can enable
 #define DEBUG
 #include <evo-engine.h>
 ----
-
-IMPORTANT: This log output is still affected by the global logging level

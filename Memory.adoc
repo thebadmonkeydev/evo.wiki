@@ -1,7 +1,3 @@
-## Types
-
-## Allocating Memory
-
 ifdef::env-github[]
 :tip-caption: :bulb:
 :note-caption: :information_source:
@@ -25,3 +21,8 @@ IMPORTANT: Asciidoctor is awesome, don't forget!
 CAUTION: Don't forget to add the `...-caption` document attributes in the header of the document on GitHub.
 
 WARNING: You have no reason not to use Asciidoctor.
+
+## Types
+
+## Allocating Memory
+

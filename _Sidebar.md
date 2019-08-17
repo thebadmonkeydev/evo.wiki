@@ -1,11 +1,13 @@
 - [[Home|Home]]
-- Engine Design
-  - [[Core|Design-Core]]
-    - [[Types and Memory Management|Design-Memory]]
-    - [[Logging|Design-Logging]]
-    - [[Configuration Files|Design-Configuration]]
 - Using Evo
-  - [[Core|Usage - Core]]
-    - [[Types and Memory Management|Usage-Memory]]
-    - [[Logging|Usage-Logging]]
+  - [[Core|Usage:-Core]]
+    - [[Types and Memory Management|Usage:-Memory]]
+    - [[Logging|Usage:-Logging]]
     - [[Configuration Files|Usage:-Configuration]]
+- Engine Design
+  - [[Core|Design:-Core]]
+    - [[Types and Memory Management|Design:-Memory]]
+    - [[Algorithms|Design:-Algorithms]]
+    - [[Data Structures|Design:-Data Structures]]
+    - [[Logging|Design:-Logging]]
+    - [[Configuration Files|Design:-Configuration]]

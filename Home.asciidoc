@@ -8,39 +8,46 @@ endif::[]
 
 :toc:
 
+= The Evo game/simulation engine
+
+== Using this Wiki
+
 This wiki is where I'll be documenting all of the design/implementation decisions I make along the way.  I'll create high-level sections on this main page with links to more detailed pages under each section.
 
 _Disclaimer: This documentation assumes at least a general knowledge of game engine use.  I will not be discussing how to make a game, but rather the design, implementation, and use of some more advanced programming techniques._
 
-# Motivation
+=== Motivations
 The design of our engine is inspired primarily by this link:https://software.intel.com/en-us/articles/designing-the-framework-of-a-parallel-game-engine/[Intel article].  I've always been fascinated with game engines even before there was a such thing as a packaged scene graph product.  This engine will be cross-platform, supporting Linux/MacOSX/Windows, open source (obviously), and DEEPLY multi-threaded.  I'd like to take a from-scratch look at building a multi-threaded game engine.
 
 One of the biggest paradigm shifts that must be made from a more traditional approach is to stop thinking of game engine logic as a thread or sequential process.  There are millions of interactions, calculations, and transformations that happen over and over during the execution of a simutaion or game.  We're going to adopt the idea of a "Job".  Everything that needs to happen in our engine whether that be performing a ray intersection check or loading a mesh file will all be decompossed and designed in such a way as to allow them to be executed as a batch of jobs across our task manager's worker threads.
 
-# Examples
+=== Examples
 I'm including an `/examples` directory at the root of the project which will be used both as a test bed as well as provide examples for client application development (hopefully built fairly organically as we build/test different engine features.
 
 * link:https://github.com/thebadmonkeydev/evo/tree/master/examples/ex01[Basic Engine inclusion/use]
 
-# Engine Architecture
+=== Benchmarking
+There is also another CMake project located in `/benchmark` that will be used as a place to bootstrap benchmark measurements during the design and decision making process as different engine elements are developed.
+
+== Engine Architecture
 
 image:framework-manager-systems-architecture.jpg[Framework/Manager/System Architecture Diagram from Intel]
 
-.**link:Core.md[Core]**
+=== link:Core.md[Core]
 __The core of the Evo engine implements low-level functionality such as platform-independent typedefs, memory allocation/management, configuration management, and really anything necessary for engine functionality outside of the framework, manager, system abstractions.__
 
 
-.**link:Framework.asciidoc[Framework]**
+=== link:Framework.asciidoc[Framework]
 __The "framework" composes the functional elements of the engine that glue together the managers and subsystems into a coherent application.  This includes the implementation of the actual game loop, universal scene/object abstractions, and the scheduler.__
 
 
-.**link:Managers.asciidoc[Managers]**
+=== link:Managers.asciidoc[Managers]
 __Engine global functionality is broken up into singleton managers.  For instance, the Task manager that is responsible for queueing and executing jobs from the system interface.  This is consequently one of the most important managers regarding thread safety/performance.__
 
-.**link:Interfaces.asciidoc[Interfaces]**
+=== link:Interfaces.asciidoc[Interfaces]
 __The System interfaces represent the means of communication between managers, the framework, and independent sub systems such as the graphics or audio systems.  THe framework also has access to subsystems via these same interfaces.__
 
-.**link:Systems.asciidoc[Systems]**
+=== link:Systems.asciidoc[Systems]
 __Systems represent the more classically identified pieces of a game engine.  The graphics, audio, physics, etc. systems are implemented independently of one another and communicate with managers through the interfaces described above.__
 
 

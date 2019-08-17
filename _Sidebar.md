@@ -1,5 +1,6 @@
 - [[Home|Home]]
 - [[Core|Core]]
+  - [[Execution Workflow|Entrypoint]]
   - [[Primitive Types|Primitives]]
   - [[Memory Management|Memory]]
   - [[Logging|Logging]]

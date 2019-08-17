@@ -14,7 +14,8 @@ I'm including an `/examples` directory at the root of the project which will be 
 # Engine Architecture
 
 - [[Core|Core]]
-  - [[Logging|Evo::Logging]]
+  - [[Memory Management|Memory]]
+  - [[Logging|Logging]]
 
 - [[Framework|Framework namespace]]
 

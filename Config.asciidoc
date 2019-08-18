@@ -11,6 +11,15 @@ endif::[]
 
 == The Problem
 
+== Proto Buffers
+
+== Structured Text formats
+
+=== YAML/TOML
+=== JSON
+=== INI
+
+
 == The Solution
 
 === Config file format

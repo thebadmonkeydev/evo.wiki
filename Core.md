@@ -3,3 +3,8 @@
 - Memory
 - Logging
 - Configuration
+- Data Structures
+  - RungBuffer (Circular Queue)
+    - Concurrent access AND Edit
+    - Thread safety is a must
+  - RBTree (std::map is implemented as an rbtree)

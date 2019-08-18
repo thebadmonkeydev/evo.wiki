@@ -9,14 +9,11 @@ endif::[]
 :toc:
 :toc-title:
 
-== The problem
+== Stack vs. Heap in C++
 
-=== Stack vs. Heap
+== Why do we care about memory allocation
 
-== The Solution
-In C++ there are two places to allocate memory
-
-=== Controlling Allocation
+== Controlling Allocation
 
 === The Allocator Pattern
 
@@ -27,3 +24,7 @@ In C++ there are two places to allocate memory
 ==== Block__(Pool)__ Allocator
 
 ==== Heap Allocator
+
+== Measuring allocations
+
+=== The proxy allocator

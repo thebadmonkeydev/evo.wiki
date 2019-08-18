@@ -1,1 +1,28 @@
-ffff
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+:toc:
+:toc-title:
+
+== What is cross-platform development?
+
+=== OS independence
+
+=== Compiler Independence
+
+== What platforms to target?
+
+=== Designating a Primary Platform
+
+=== Supported platforms
+
+* PC
+** Linux
+** Windows
+** MacOS
+

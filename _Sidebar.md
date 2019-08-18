@@ -24,3 +24,4 @@
     - [[Asset Files|Assets]]
 - Examples
   - [Example 1 - Basic execution workflow](https://github.com/thebadmonkeydev/evo/tree/master/examples/ex01)
+  - [Example 2 - Primitive Types](https://github.com/thebadmonkeydev/evo/tree/master/examples/ex02)

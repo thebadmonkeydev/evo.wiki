@@ -1,6 +1,6 @@
 - [[Home|Home]]
 - [[Cross Platform Design|Cross Platform]]
-- [[Multi-threaded|Multi-threaded]]
+- [[Multithreading|Multithreading]]
 - [[Core|Core]]
   - [[Execution Workflow|Entrypoint]]
   - [[Primitive Types|Primitives]]
